@@ -1,0 +1,6 @@
+{
+  "name": "Axiom",
+  "description": "College-level math solver with step-by-step derivations and interactive 2D function graphing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

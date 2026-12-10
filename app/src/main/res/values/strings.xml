@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Axiom</string>
+    <string name="nav_solve">Solve</string>
+    <string name="nav_graph">Graph</string>
+    <string name="nav_history">History</string>
+    <string name="solver_title">Axiom Solver</string>
+    <string name="solver_subtitle">College calculus, linear algebra &amp; ODEs</string>
+    <string name="solver_input_label">Enter a problem or expression</string>
+    <string name="solver_input_hint">e.g. ∫ x·e^(-x²) dx  or  y\'\' - 3y\' + 2y = 0</string>
+    <string name="solver_solve_button">Solve Step-by-Step</string>
+    <string name="solver_photo_button">Photo</string>
+    <string name="solver_keypad_toggle">Keypad</string>
+    <string name="solver_plot_button">Plot in Graph Studio</string>
+    <string name="solver_follow_up_hint">Ask about a step or theorem…</string>
+    <string name="graph_title">Graph Studio</string>
+    <string name="graph_add_function">Add f(x)</string>
+    <string name="graph_expression_hint">e.g. exp(-0.2*x)*sin(3*x)</string>
+    <string name="graph_derivative_toggle">f\'(x) Derivative</string>
+    <string name="graph_integral_toggle">∫ Area [a, b]</string>
+    <string name="graph_critical_toggle">Roots &amp; Extrema</string>
+    <string name="history_title">Saved Derivations</string>
+    <string name="history_search_hint">Search solved problems…</string>
+    <string name="history_empty_title">No saved derivations yet</string>
+    <string name="history_empty_subtitle">Solved college math problems appear here automatically for offline review and re-plotting.</string>
+</resources>
